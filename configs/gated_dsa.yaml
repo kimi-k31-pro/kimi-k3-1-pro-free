@@ -1,0 +1,5 @@
+model: moonshotai/Kimi-K3.1-Pro
+params_total: 2.8T
+params_active: 104B
+context_window: 1048576
+attention: gated_dsa

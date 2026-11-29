@@ -1,0 +1,4 @@
+[project]
+name = "kimi-k31-client"
+version = "3.1.0"
+requires-python = ">=3.10"
